@@ -19,8 +19,8 @@ with real data.
 ## Branches
 
 - `main` — deployed. The redesign on Keystatic, live at
-  `https://portfolio-cavera.vercel.app` (Vercel Production tracks `main`; there
-  is no custom domain). Keystatic's admin UI there commits to `main`, so every
+  `https://cavera.dev` (Vercel Production tracks `main`;
+  domain and DNS at Cloudflare). Keystatic's admin UI there commits to `main`, so every
   admin save triggers a Production rebuild.
 - `redesign-merge` — the old Notion-backed redesign, kept as a rollback
   reference. Not deployed from; safe to delete once the Keystatic site has

@@ -2,7 +2,7 @@ export const CAVERA = {
 	name: 'Leonardo Fonseca',
 	twitter: '@cavera_de',
 	portfolio: {
-		url: 'https://portfolio-cavera.vercel.app/',
+		url: 'https://cavera.dev/',
 		name: 'Leonardo Fonseca — Solutions Architect & Front-end Developer',
 		description: 'Solutions Architect and front-end developer scoping and shipping web products across Latin America.',
 	},

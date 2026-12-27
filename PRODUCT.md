@@ -23,7 +23,7 @@ Designer, engineer and architect in one person: 15+ years spanning typographic a
 ## Operating Context
 
 - Content is authored as files in `content/` and edited through Keystatic at `/keystatic`; GitHub-mode saves commit to `main` and rebuild production.
-- Deployed on Vercel at `https://portfolio-cavera.vercel.app` (no custom domain).
+- Deployed on Vercel at `https://cavera.dev` (domain and DNS at Cloudflare).
 - Every route is statically prerendered for `en` and `es`.
 
 ## Capabilities and Constraints
